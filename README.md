@@ -48,6 +48,4 @@ The OSM extracts change daily; the archived files are the snapshot used in the a
 
 *Earlier design*: an earlier label-based correction that is not used in the reported results; kept for transparency. *Superseded*: replaced by a later step. Step numbers 11, 12, 15, 21 and 22 are not used.
 
-## Citation
 
-Zenodo: https://doi.org/xxx
