@@ -1,6 +1,4 @@
 
-# Places of worship: register to OpenStreetMap linkage
-
 R code that links the register of places of worship registered for marriage in England and Wales (GRO) to OpenStreetMap (OSM) and estimates coverage by religious group with deterministic and probabilistic (Fellegi–Sunter) record linkage.
 
 ## How to run
